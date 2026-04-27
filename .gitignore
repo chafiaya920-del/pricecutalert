@@ -1,0 +1,4 @@
+.netlify/
+index.html
+*.env
+__pycache__/
